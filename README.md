@@ -32,6 +32,9 @@ The project was developed as part of the Networking and TCP/IP Architecture cour
 - Institution: ISET Zaghouan
 - Program: Réseaux et Services Informatiques (RSI)
 - Course: Networking and TCP/IP Architecture
+- ## Network Topology
+
+![Network Topology](network-topology.png)
 - Project type: Academic Team Project
 - Team size: 2 students
 
